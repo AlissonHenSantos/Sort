@@ -16,7 +16,7 @@ public class SelectionSort<T> extends ObservableSort<T> {
             notificarComparacao(minIndice, i);
             if(comparator.compare(array[i],array[minIndice])<0)
                 minIndice = i;
-         }// fim for         
+         }       
          return minIndice;          
     }
 
@@ -24,7 +24,7 @@ public class SelectionSort<T> extends ObservableSort<T> {
         for(int i=0;i<array.length-1;i++){
             int indiceMenor = indiceMenorValorVetor(array, i, comparator);
                 troca(array, i, indiceMenor);
-        }// fim for
+        }
         notificarConclusao();
         return  array;
     }

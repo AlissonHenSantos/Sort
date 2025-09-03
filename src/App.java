@@ -62,5 +62,16 @@ public class App {
         fim = System.currentTimeMillis();
         System.out.println("Insertion Sort Tempo em ms:"+ (fim-inicio)  );
     
+        Integer[] vetorShell = vetorInteiros.clone();
+     
+
+        ShellSort shellSort = new ShellSort();
+        insertionSort.setObserver(observador);
+        inicio = System.currentTimeMillis();
+
+        shellSort.sort(vetorShell);
+        fim = System.currentTimeMillis();
+        System.out.println("Shell Sort Tempo em ms:"+ (fim-inicio)  );
+        
     }
 }
